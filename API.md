@@ -1,9 +1,15 @@
-# Entities
+# Use
 
-## Entity add ((string)name)
+## Request
 
-## _remove_ 
+## Results
 
-## Entity addAtribute ((int) id, (int) attribute_id) 
+## APIS
 
-## _removeAttribute_
+### Entity add ((string)name)
+
+### _remove_ 
+
+### Entity addAtribute ((int) id, (int) attribute_id) 
+
+### _removeAttribute_
