@@ -30,8 +30,22 @@ Results:
 
 ## Format of result
 ### `dataset`
-* `id` id of dataset
+* `id` id of `dataset`
 * `entity` [`entity`](#entity) result
-* `data` [data](#data) result
+* `data` array of [`data`](#data)
+
+### `data`
+* `id` id of `data`
+* `dataset` id of [`dataset`](#dataset)
+* `value` value of this `data`
+* `name` of [`attribute`](#attribute) model for this `data`
+* `attribute` id of [`attribute`](#attribute) model for this `data`
 
 ### `entity`
+* `id` id of `entity`
+* `name` name of `entity`
+* `attributes` array of [`attribute`](#attribute) with added value `defaultValue`
+
+### `attribute`
+* `id` id of `attribute`
+* `name` name of `attribute`
