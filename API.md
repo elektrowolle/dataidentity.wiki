@@ -23,6 +23,8 @@ Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://
 required arguments: 
 * `entity` id of [`entity`](#entity) as model for new dataset
 
+Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?args={'entity': 142}](http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?args={'entity': 142})
+
 ## Format of result
 ### `dataset`
 * `id` id of dataset
