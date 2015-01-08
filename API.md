@@ -23,35 +23,10 @@ Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://
 required arguments: 
 * `entity` id of [`entity`](#entity) as model for new dataset
 
-optional arguments:
-* `position` which can be either a geolocation code or an address
-
-
-## `kiosk`
-### `kioskUpdates`
-required arguments:
-* `name` name of kiosk 
-
-optional arguments
-* `key` can be either one or more keys of options. Standard keys are:
-  * integer in degrees: `rotation` rotation of screen
-  * json: `style` 
-    * array of css styles. The key is the identifier and the value the css code.
-  * boolean: `refresh` holds a value if the kiosk should refresh in the next turn.
-  * mixed: it is also possible to ask for any other key. Even if it's rather unlikely to get a result.
-
-### `remoteControl`
-This one sets values for a different kiosk. They'll be only valid till they are changed again.
-
-required arguments:
-* `name` name of kiosk
-* `key` key of the option (as refered at the kioskUpdates request)
-* `value` the value to set
-
-Please notice that `rotation ` as in kioskUpdates will dilever an integer
-
 ## Format of result
 ### `dataset`
 * `id` id of dataset
 * `entity` [`entity`](#entity) result
 * `data` [data](#data) result
+
+### `entity`
