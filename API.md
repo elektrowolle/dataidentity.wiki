@@ -23,10 +23,40 @@ Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://
 required arguments: 
 * `entity` id of [`entity`](#entity) as model for new dataset
 
-Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?entity=142](http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?entity=142)
+Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?entity=142](http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?entity=4913)
 
 Results:
 * `dataset` new [`dataset`](#dataset)
+
+### `changeName ` 
+required arguments: 
+* `id` id of `dataset` to change name of
+* `name` new name for `dataset`
+
+Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=142&name=bigCat](http://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=142&name=bigCat)
+
+Results:
+* `dataset` changed [`dataset`](#dataset)
+
+### `changeValue ` 
+required arguments: 
+* `id` id of `dataset`
+* `data` id of `data` to change
+* `value` new value for `data`
+
+Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=142&data=219&value=180](ttp://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=142&data=219&value=180)
+
+Results:
+* `data` changed [`data`](#data)
+
+### `delete ` 
+required arguments: 
+* `id` id of `dataset` to change name of
+
+Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/delete.json?id=143](http://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=143)
+
+Results:
+* `empty` with content `empty`
 
 ## Format of result
 ### `dataset`
