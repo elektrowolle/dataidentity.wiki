@@ -19,12 +19,13 @@ Results:
 
 Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
 
-### `announce ` 
+### `add ` 
 required arguments: 
-* `name`
+* `entity` id of [`entity`](#entity) as model for new dataset
 
 optional arguments:
 * `position` which can be either a geolocation code or an address
+
 
 ## `kiosk`
 ### `kioskUpdates`
