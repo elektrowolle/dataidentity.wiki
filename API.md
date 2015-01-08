@@ -11,14 +11,16 @@ If you can't use the rewrite rules in `.htaccess` for any reason, the api reques
   * ~~`js` an example javascript to handle the data (Needs jquery)~~ Not supported at this moment.
 
 # Apis
-## `arrivals`
-###`show` 
+## `datsets`
+###`all` 
 optional arguments:
 
-* `fitler` can be
-  * `today` for todays arrivals
-  * `former` for former arrivals
-  * `since` for arrivals since a specified `time`
+no optional arguments.
+
+Results:
+Array of `dataset`s.
+
+Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
 
 ### `announce ` 
 required arguments: 
