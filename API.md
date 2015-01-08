@@ -13,12 +13,9 @@ If you can't use the rewrite rules in `.htaccess` for any reason, the api reques
 # Apis
 ## `datsets`
 ###`all` 
-optional arguments:
-
-no optional arguments.
 
 Results:
-Array of `dataset`s.
+* `datasets` Array of `dataset`s.
 
 Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
 
@@ -51,3 +48,9 @@ required arguments:
 * `value` the value to set
 
 Please notice that `rotation ` as in kioskUpdates will dilever an integer
+
+## Format of result
+### `dataset`
+* `id` id of dataset
+* `entity` [`entity`](#entity) result
+* `data` [data](#data) result
