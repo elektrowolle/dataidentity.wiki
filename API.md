@@ -25,6 +25,9 @@ required arguments:
 
 Example: [http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?entity=142](http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?entity=142)
 
+Results:
+* `dataset` new [`dataset`](#dataset)
+
 ## Format of result
 ### `dataset`
 * `id` id of dataset
