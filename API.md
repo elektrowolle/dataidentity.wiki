@@ -12,6 +12,11 @@ If you can't use the rewrite rules in `.htaccess` for any reason, the api reques
 
 # Apis
 ## `datsets`
+
+### get an individual `dataset`](#dataset)
+
+Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/241.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
+
 ###`all` 
 
 Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
