@@ -180,6 +180,17 @@ Results:
 * `empty` with content `empty`
 
 ## `entities`
+
+### get an individual [`entity`](#entity)
+
+Example GET: [http://dataidentitity.brainisoff.com/api/v0/entity/4924.json](http://dataidentitity.brainisoff.com/api/v0/entity/138.json)
+
+Example apirequest:
+
+    apiRequest('entity', '4924', 'json').done(function(data){
+      var entity = data.entity;
+    });
+
 ###`all` 
 
 Results:
