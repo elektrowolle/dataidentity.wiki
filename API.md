@@ -19,7 +19,7 @@ Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/241.json](htt
 
 Example apirequest:
 
-    apiRequest('datasets', '162', 'json').done(function(data){
+    apiRequest('datasets', '241', 'json').done(function(data){
       for(var _datasetI in data.datasets){
         var dataset = data.datasets[_datasetI];
       }
