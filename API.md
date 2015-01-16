@@ -15,14 +15,12 @@ If you can't use the rewrite rules in `.htaccess` for any reason, the api reques
 
 ### get an individual [`dataset`](#dataset)
 
-Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/241.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
+Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/241.json](http://dataidentitity.brainisoff.com/api/v0/datasets/241.json)
 
 Example apirequest:
 
     apiRequest('datasets', '241', 'json').done(function(data){
-      for(var _datasetI in data.datasets){
-        var dataset = data.datasets[_datasetI];
-      }
+      var dataset = data.dataset;
     });
 
 ###`all` 
@@ -32,7 +30,9 @@ Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](htt
 Example apirequest:
 
     apiRequest('datasets', 'all', 'json').done(function(data){
-        var dataset = data.dataset;
+      for(var _datasetI in data.datasets){
+        var dataset = data.datasets[_datasetI];
+      }
     });
 
 Results:
@@ -98,6 +98,17 @@ Results:
 * `empty` with content `empty`
 
 ## `attributes`
+
+### get an individual [`attribute`](#attribute)
+
+Example GET: [http://dataidentitity.brainisoff.com/api/v0/attribute/138.json](http://dataidentitity.brainisoff.com/api/v0/attribute/138.json)
+
+Example apirequest:
+
+    apiRequest('attribute', '138', 'json').done(function(data){
+      var attribute = data.attribute;
+    });
+
 ###`all` 
 
 Example: GET [http://dataidentitity.brainisoff.com/api/v0/attributes/all.json](http://dataidentitity.brainisoff.com/api/v0/attributes/all.json)
