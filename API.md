@@ -17,6 +17,14 @@ If you can't use the rewrite rules in `.htaccess` for any reason, the api reques
 
 Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/241.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
 
+Example apirequest:
+
+    apiRequest('datasets', '162', 'json').done(function(data){
+      for(var _datasetI in data.datasets){
+        var dataset = data.datasets[_datasetI];
+      }
+    });
+
 ###`all` 
 
 Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
