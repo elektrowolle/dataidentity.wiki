@@ -32,9 +32,7 @@ Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](htt
 Example apirequest:
 
     apiRequest('datasets', 'all', 'json').done(function(data){
-      for(var _datasetI in data.datasets){
-        var dataset = data.datasets[_datasetI];
-      }
+        var dataset = data.dataset;
     });
 
 Results:
