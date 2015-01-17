@@ -63,7 +63,7 @@ required arguments:
 * `data` id of `data` to change
 * `value` new value for `data`
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=142&data=219&value=180](http://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=142&data=219&value=180)
+Example: GET [http://dataidentitity.brainisoff.com/api/v0/datasets/changeValue.json?id=142&data=219&value=180](http://dataidentitity.brainisoff.com/api/v0/datasets/changeValue.json?id=142&data=219&value=180)
 
 Example apirequest:   
 
@@ -71,6 +71,27 @@ Example apirequest:
       "id"   : 142,
       "data" : 219,
       "value": 180
+    };
+
+    apiRequest('datasets', 'changeValue', 'json', args).done(function(data){
+        var data = data.dataset;
+    });
+
+Results:
+* `data` changed [`data`](#data)
+
+### `getValue ` 
+required arguments: 
+* `id` id of `dataset`
+* `data` id of `data` to get
+
+Example: GET [http://dataidentitity.brainisoff.com/api/v0/datasets/getValue.json?id=142&data=219](http://dataidentitity.brainisoff.com/api/v0/datasets/getValue.json?id=142&data=219)
+
+Example apirequest:   
+
+    var args = {
+      "id"   : 142,
+      "data" : 219
     };
 
     apiRequest('datasets', 'changeValue', 'json', args).done(function(data){
