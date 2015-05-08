@@ -15,7 +15,7 @@ If you can't use the rewrite rules in `.htaccess` for any reason, the api reques
 
 ### get an individual [`dataset`](#dataset)
 
-Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/241.json](http://dataidentitity.brainisoff.com/api/v0/datasets/241.json)
+Example GET: [http://localhost/api/v0/datasets/241.json](http://localhost/api/v0/datasets/241.json)
 
 Example apirequest:
 
@@ -25,7 +25,7 @@ Example apirequest:
 
 ###`all` 
 
-Example GET: [http://dataidentitity.brainisoff.com/api/v0/datasets/all.json](http://dataidentitity.brainisoff.com/api/v0/datasets/all.json)
+Example GET: [http://localhost/api/v0/datasets/all.json](http://localhost/api/v0/datasets/all.json)
 
 Example apirequest:
 
@@ -42,7 +42,7 @@ Results:
 required arguments: 
 * `entity` id of [`entity`](#entity) as model for new dataset
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?entity=142](http://dataidentitity.brainisoff.com/api/v0/datasets/add.json?entity=4913)
+Example: GET [http://localhost/api/v0/datasets/add.json?entity=142](http://localhost/api/v0/datasets/add.json?entity=4913)
 
 Example apirequest:
     
@@ -63,7 +63,7 @@ required arguments:
 * `data` id of `data` to change
 * `value` new value for `data`
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/datasets/changeValue.json?id=142&data=219&value=180](http://dataidentitity.brainisoff.com/api/v0/datasets/changeValue.json?id=142&data=219&value=180)
+Example: GET [http://localhost/api/v0/datasets/changeValue.json?id=142&data=219&value=180](http://localhost/api/v0/datasets/changeValue.json?id=142&data=219&value=180)
 
 Example apirequest:   
 
@@ -85,7 +85,7 @@ required arguments:
 * `id` id of `dataset`
 * `data` id of `data` to get
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/datasets/getValue.json?id=142&data=219](http://dataidentitity.brainisoff.com/api/v0/datasets/getValue.json?id=142&data=219)
+Example: GET [http://localhost/api/v0/datasets/getValue.json?id=142&data=219](http://localhost/api/v0/datasets/getValue.json?id=142&data=219)
 
 Example apirequest:   
 
@@ -105,7 +105,7 @@ Results:
 required arguments: 
 * `id` id of `dataset` to change name of
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/datasets/delete.json?id=143](http://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=143)
+Example: GET [http://localhost/api/v0/datasets/delete.json?id=143](http://localhost/api/v0/datasets/changeName.json?id=143)
 
 Example apirequest:   
 
@@ -122,7 +122,7 @@ Results:
 
 ### get an individual [`attribute`](#attribute)
 
-Example GET: [http://dataidentitity.brainisoff.com/api/v0/attribute/138.json](http://dataidentitity.brainisoff.com/api/v0/attribute/138.json)
+Example GET: [http://localhost/api/v0/attribute/138.json](http://localhost/api/v0/attribute/138.json)
 
 Example apirequest:
 
@@ -132,7 +132,7 @@ Example apirequest:
 
 ###`all` 
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/attributes/all.json](http://dataidentitity.brainisoff.com/api/v0/attributes/all.json)
+Example: GET [http://localhost/api/v0/attributes/all.json](http://localhost/api/v0/attributes/all.json)
 
 Example apirequest:   
 
@@ -149,7 +149,7 @@ Results:
 required arguments: 
 * `name` name for new dataset
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/attributes/add.json?entity=bigness](http://dataidentitity.brainisoff.com/api/v0/attributes/add.json?name=bigness)
+Example: GET [http://localhost/api/v0/attributes/add.json?entity=bigness](http://localhost/api/v0/attributes/add.json?name=bigness)
 
 Example apirequest:
     
@@ -169,7 +169,7 @@ required arguments:
 * `id` id of [`attribute`](#attribute) to change name of
 * `name` new name for `attribute`
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/attribute/changeName.json?id=147&name=location](http://dataidentitity.brainisoff.com/api/v0/attribute/changeName.json?id=147&name=location)
+Example: GET [http://localhost/api/v0/attribute/changeName.json?id=147&name=location](http://localhost/api/v0/attribute/changeName.json?id=147&name=location)
 
     var args = {
       "id"  : 147,
@@ -187,7 +187,7 @@ Results:
 required arguments: 
 * `id` id of `attribute` to change name of
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/datasets/attribute.json?id=150](http://dataidentitity.brainisoff.com/api/v0/attribute/changeName.json?id=150)
+Example: GET [http://localhost/api/v0/datasets/attribute.json?id=150](http://localhost/api/v0/attribute/changeName.json?id=150)
 
 Example apirequest:   
 
@@ -204,7 +204,7 @@ Results:
 
 ### get an individual [`entity`](#entity)
 
-Example GET: [http://dataidentitity.brainisoff.com/api/v0/entity/4924.json](http://dataidentitity.brainisoff.com/api/v0/entity/138.json)
+Example GET: [http://localhost/api/v0/entity/4924.json](http://localhost/api/v0/entity/138.json)
 
 Example apirequest:
 
@@ -217,7 +217,7 @@ Example apirequest:
 Results:
 * `entities` Array of [`entity`](#entity)/ies.
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/entities/all.json](http://dataidentitity.brainisoff.com/api/v0/entities/all.json)
+Example: GET [http://localhost/api/v0/entities/all.json](http://localhost/api/v0/entities/all.json)
 
 Example apirequest:
 
@@ -231,7 +231,7 @@ Example apirequest:
 required arguments: 
 * `name` name for new (`entity`) as model for new dataset
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/entities/add.json?entity=142](http://dataidentitity.brainisoff.com/api/v0/entities/add.json?name=BigCats)
+Example: GET [http://localhost/api/v0/entities/add.json?entity=142](http://localhost/api/v0/entities/add.json?name=BigCats)
 
     var args = {
       "name": BigCats
@@ -249,7 +249,7 @@ required arguments:
 * `id` id of `entity` to change name of
 * `name` new name for `entity`
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/entities/changeName.json?id=142&name=bigCat](http://dataidentitity.brainisoff.com/api/v0/entities/changeName.json?id=4913&name=bigCat)
+Example: GET [http://localhost/api/v0/entities/changeName.json?id=142&name=bigCat](http://localhost/api/v0/entities/changeName.json?id=4913&name=bigCat)
 
 Example apirequest:   
 
@@ -274,7 +274,7 @@ required arguments:
   * `attributeDefaultValue` additionally requires `value`
   * `deleteAttribute`
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/entities/attribute.json?id=4913&attribute=145&value=operation=addAtribute](http://dataidentitity.brainisoff.com/api/v0/entities/attribute.json?id=4913&attribute=145&value=operation=addAtribute)
+Example: GET [http://localhost/api/v0/entities/attribute.json?id=4913&attribute=145&value=operation=addAtribute](http://localhost/api/v0/entities/attribute.json?id=4913&attribute=145&value=operation=addAtribute)
 
 Example apirequest:   
 
@@ -312,7 +312,7 @@ Additional for `operation`: `addAttribute` and `attributeDefaultValue`:
 required arguments: 
 * `id` id of `dataset` to change name of
 
-Example: GET [http://dataidentitity.brainisoff.com/api/v0/entities/delete.json?id=4914](http://dataidentitity.brainisoff.com/api/v0/datasets/changeName.json?id=4914)
+Example: GET [http://localhost/api/v0/entities/delete.json?id=4914](http://localhost/api/v0/datasets/changeName.json?id=4914)
 
 Example apirequest:   
 
